@@ -17,35 +17,42 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1100&color=0EA5E9&center=true&vCenter=true&width=760&height=38&lines=Building+practical+AI+systems;Machine+Learning+%7C+Computer+Vision;From+data+to+real-world+software" alt="Animated introduction"/>
 
+<p>
+  <a href="#about">ABOUT</a> &nbsp; · &nbsp;
+  <a href="#projects">PROJECTS</a> &nbsp; · &nbsp;
+  <a href="#stack">TECH STACK</a> &nbsp; · &nbsp;
+  <a href="#analytics">ANALYTICS</a> &nbsp; · &nbsp;
+  <a href="#community">COMMUNITY</a>
+</p>
+
 </div>
 
 ---
 
+<a name="about"></a>
 <h2 align="center">01 / THE BUILDER</h2>
 
 <table>
 <tr>
 <td width="58%" valign="top">
 
-### Hi, I'm Ahmed.
+<h3>Hi, I'm Ahmed.</h3>
 
-I'm studying **Computer Science and Artificial Intelligence at Sphinx University**, with a focus on applied machine learning and computer vision.
+<p>I'm studying <strong>Computer Science and Artificial Intelligence at Sphinx University</strong>, with a focus on applied machine learning and computer vision.</p>
 
-I enjoy taking an idea beyond a notebook: working with data, integrating models, building APIs, connecting databases, and shaping the result into software people can use.
+<p>I enjoy taking an idea beyond a notebook: working with data, integrating models, building APIs, connecting databases, and shaping the result into software people can use.</p>
 
-My approach is simple: **understand the problem, build the system, measure what matters, and document the trade-offs.**
+<p>My approach is simple: <strong>understand the problem, build the system, measure what matters, and document the trade-offs.</strong></p>
 
 </td>
 <td width="42%" valign="top">
 
-### CURRENT SIGNAL
+<h3>CURRENT SIGNAL</h3>
 
-| Focus | Direction |
-|:--|:--|
-| Primary | Applied AI / ML |
-| Vision | Computer Vision |
-| Building | End-to-end applications |
-| Mindset | Experiment · Evaluate · Iterate |
+<p><strong>PRIMARY</strong><br/>Applied AI / Machine Learning</p>
+<p><strong>VISION</strong><br/>Computer Vision</p>
+<p><strong>BUILDING</strong><br/>End-to-end applications</p>
+<p><strong>MINDSET</strong><br/>Experiment · Evaluate · Iterate</p>
 
 </td>
 </tr>
@@ -59,6 +66,7 @@ My approach is simple: **understand the problem, build the system, measure what 
 
 ---
 
+<a name="projects"></a>
 <h2 align="center">02 / SELECTED BUILDS</h2>
 <p align="center">A selection of projects across computer vision, AI applications and product engineering.</p>
 
@@ -127,6 +135,7 @@ My approach is simple: **understand the problem, build the system, measure what 
 
 ---
 
+<a name="stack"></a>
 <h2 align="center">03 / TECH STACK</h2>
 <p align="center">Tools I have used across coursework, experiments and projects.</p>
 
@@ -159,6 +168,7 @@ My approach is simple: **understand the problem, build the system, measure what 
 
 ---
 
+<a name="analytics"></a>
 <h2 align="center">04 / GITHUB ANALYTICS</h2>
 <p align="center">Live cards generated from public GitHub activity. Numbers may vary as repositories and activity change.</p>
 
@@ -177,26 +187,23 @@ My approach is simple: **understand the problem, build the system, measure what 
 
 ---
 
+<a name="community"></a>
 <h2 align="center">05 / LEARNING & COMMUNITY</h2>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### DEPI · Digital Egypt Pioneers Initiative
-
-**Microsoft Machine Learning Engineer Track**
-
-Focused training across machine learning, deep learning and applied AI workflows.
+<h3>DEPI · Digital Egypt Pioneers Initiative</h3>
+<p><strong>Microsoft Machine Learning Engineer Track</strong></p>
+<p>Focused training across machine learning, deep learning and applied AI workflows.</p>
 
 </td>
 <td width="50%" valign="top">
 
-### IEEE · AI / ML Community
-
-**Machine Learning Vice Head — IEEE Al-Azhar University**
-
-Contributing to technical learning, community activities and machine-learning initiatives.
+<h3>IEEE · AI / ML Community</h3>
+<p><strong>Machine Learning Vice Head — IEEE Al-Azhar University</strong></p>
+<p>Contributing to technical learning, community activities and machine-learning initiatives.</p>
 
 </td>
 </tr>
