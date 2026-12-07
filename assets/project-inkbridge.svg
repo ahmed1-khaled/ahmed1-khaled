@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" role="img" aria-labelledby="t d">
+<title id="t">INKBRIDGE</title><desc id="d">Tablet writing mirrored to Windows</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081526"/><stop offset=".65" stop-color="#112541"/><stop offset="1" stop-color="#191B3D"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#68E3FF"/><stop offset="1" stop-color="#A78BFA"/></linearGradient><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7894B7" stroke-opacity=".09"/></pattern></defs>
+<rect width="720" height="260" rx="20" fill="url(#bg)"/><rect width="720" height="260" rx="20" fill="url(#g)"/><circle cx="590" cy="120" r="130" fill="#68E3FF" opacity=".07"/>
+<rect x="34" y="32" width="4" height="196" rx="2" fill="url(#line)"/>
+<text x="62" y="73" fill="#68E3FF" font-family="monospace" font-size="11" letter-spacing="2">FEATURED PROJECT / CROSS-PLATFORM</text>
+<text x="62" y="125" fill="#F2F7FF" font-family="Arial,sans-serif" font-size="31" font-weight="700">INKBRIDGE</text>
+<text x="62" y="157" fill="#B2C3D9" font-family="Arial,sans-serif" font-size="14">Tablet writing mirrored to Windows</text>
+<path d="M62 185H330" stroke="#547391" stroke-opacity=".55"/><text x="62" y="209" fill="#87A3C4" font-family="monospace" font-size="10" letter-spacing="1.5">DESIGNED TO SOLVE A REAL PROBLEM</text>
+undefined
+</svg>
