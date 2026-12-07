@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="title desc">
+<title id="title">Ahmed Khaled — Applied AI and Machine Learning</title>
+<desc id="desc">A light technical portfolio banner with a cyan and violet neural network illustration.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F5FCFF"/><stop offset=".58" stop-color="#E8F4FF"/><stop offset="1" stop-color="#F2EEFF"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0891B2"/><stop offset=".55" stop-color="#3278D5"/><stop offset="1" stop-color="#8062D6"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#53DFF4" stop-opacity=".28"/><stop offset="1" stop-color="#53DFF4" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6596B8" stroke-opacity=".13" stroke-width="1"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="370" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="370" rx="24" fill="url(#grid)"/>
+<circle cx="960" cy="170" r="210" fill="url(#glow)"/>
+<circle cx="1040" cy="280" r="140" fill="#A88BFF" opacity=".13" filter="url(#blur)"/>
+<path d="M0 300C190 255 300 380 520 315S865 250 1200 295" fill="none" stroke="url(#accent)" stroke-opacity=".22" stroke-width="2"/>
+<rect x="64" y="42" width="214" height="30" rx="15" fill="#E4F8FF" stroke="#0891B2" stroke-opacity=".6"/>
+<circle cx="82" cy="57" r="4" fill="#0891B2"/><text x="96" y="62" fill="#155E75" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">AI / ML PORTFOLIO</text>
+<text x="64" y="139" fill="#102A43" font-family="Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="1.5">AHMED KHALED</text>
+<rect x="65" y="160" width="72" height="4" rx="2" fill="url(#accent)"/>
+<text x="64" y="202" fill="#0E7490" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="2">APPLIED AI  /  MACHINE LEARNING</text>
+<text x="64" y="230" fill="#4B6380" font-family="Arial,sans-serif" font-size="16" letter-spacing="1.3">COMPUTER VISION  ·  SOFTWARE ENGINEERING</text>
+<text x="64" y="280" fill="#263F5D" font-family="Arial,sans-serif" font-size="15">Building practical systems from data, models and code.</text>
+<g font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1">
+ <rect x="64" y="312" width="126" height="28" rx="8" fill="#E2F5FB" stroke="#8BCBDD"/><text x="127" y="330" text-anchor="middle" fill="#155E75">PYTHON</text>
+ <rect x="200" y="312" width="126" height="28" rx="8" fill="#E7F1FF" stroke="#9ABCEB"/><text x="263" y="330" text-anchor="middle" fill="#27518B">COMPUTER VISION</text>
+ <rect x="336" y="312" width="118" height="28" rx="8" fill="#F0EAFE" stroke="#C5B4EF"/><text x="395" y="330" text-anchor="middle" fill="#5B45A5">AI SYSTEMS</text>
+</g>
+<g transform="translate(865 180)">
+ <circle r="125" fill="none" stroke="#7092B7" stroke-opacity=".24" stroke-width="1.2"/>
+ <circle r="92" fill="none" stroke="#0891B2" stroke-opacity=".34" stroke-dasharray="5 9" stroke-width="1.5"/>
+ <circle r="58" fill="#FFFFFF" stroke="url(#accent)" stroke-width="2"/>
+ <circle r="44" fill="#F0FAFF" stroke="#0891B2" stroke-opacity=".35"/>
+ <text y="9" text-anchor="middle" fill="#164B66" font-family="Arial,sans-serif" font-size="30" font-weight="700">AI</text>
+ <g stroke="url(#accent)" stroke-width="1.7" fill="none" opacity=".85">
+  <path d="M-58 -15L-108 -66L-150 -66M58 -15L108 -66L150 -66M-58 18L-112 65L-150 65M58 18L112 65L150 65"/>
+  <path d="M0 -58V-111M0 58V111M-92 0H-142M92 0H142"/>
+ </g>
+ <g fill="#0891B2">
+  <circle cx="-150" cy="-66" r="5"><animate attributeName="r" values="4;7;4" dur="2.8s" repeatCount="indefinite"/></circle>
+  <circle cx="150" cy="-66" r="5"><animate attributeName="r" values="5;8;5" dur="3.2s" repeatCount="indefinite"/></circle>
+  <circle cx="-150" cy="65" r="5"><animate attributeName="r" values="4;7;4" dur="2.5s" repeatCount="indefinite"/></circle>
+  <circle cx="150" cy="65" r="5"><animate attributeName="r" values="5;8;5" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="0" cy="-111" r="4"/><circle cx="0" cy="111" r="4"/>
+ </g>
+ <g fill="#8062D6"><circle cx="-108" cy="-66" r="4"/><circle cx="108" cy="-66" r="4"/><circle cx="-112" cy="65" r="4"/><circle cx="112" cy="65" r="4"/></g>
+ <circle r="125" fill="none" stroke="#0891B2" stroke-opacity=".24" stroke-dasharray="2 14" stroke-width="4">
+  <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="38s" repeatCount="indefinite"/>
+ </circle>
+</g>
+<text x="1135" y="344" text-anchor="end" fill="#6C83A0" font-family="monospace" font-size="10" letter-spacing="2">BUILD / LEARN / ITERATE</text>
+</svg>
